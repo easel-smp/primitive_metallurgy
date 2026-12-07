@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LL",
+    "PC"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "item": "primitivemetallurgy:crude_copper"
+    }
+  },
+  "result": {
+    "id": "primitivemetallurgy:bellow",
+    "count": 1
+  }
+}

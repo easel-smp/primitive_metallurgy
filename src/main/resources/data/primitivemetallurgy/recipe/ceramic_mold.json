@@ -1,0 +1,23 @@
+{
+  "type": "primitivemetallurgy:bloomery",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "molten_metals:unfired_ceramic_ingot_mold"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      },
+      "count": 2
+    }
+  ],
+  "duration": 50,
+  "result":{
+    "id": "molten_metals:ceramic_ingot_mold",
+    "count": 1
+  },
+  "requirements": ["primitivemetallurgy:forced_air"]
+}

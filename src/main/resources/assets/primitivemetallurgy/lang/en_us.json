@@ -1,0 +1,31 @@
+{
+  "primitivemetallurgy.configuration.title": "primitive_metallurgy Configs",
+  "primitivemetallurgy.configuration.section.primitivemetallurgy.common.toml": "primitive_metallurgy Configs",
+  "primitivemetallurgy.configuration.section.primitivemetallurgy.common.toml.title": "primitive_metallurgy Configs",
+  "primitivemetallurgy.configuration.items": "Item List",
+  "primitivemetallurgy.configuration.logDirtBlock": "Log Dirt Block",
+  "primitivemetallurgy.configuration.magicNumberIntroduction": "Magic Number Text",
+  "primitivemetallurgy.configuration.magicNumber": "Magic Number",
+
+  "container.primitivemetallurgy.bloomery": "Bloomery",
+  "block.primitivemetallurgy.bloomery": "Clay bloomery",
+  "block.primitivemetallurgy.chimney": "Bloomery chimney",
+  "block.primitivemetallurgy.unfired_chimney": "Unfired bloomery chimney",
+  "block.primitivemetallurgy.bellow": "Bellow",
+  "config.jade.plugin_primitivemetallurgy.bloomery_status": "Bloomery Status",
+  "item.primitivemetallurgy.crude_copper": "Crude Copper",
+  "item.primitivemetallurgy.unfired_clay_bucket": "Unfired clay bucket",
+  "item.primitivemetallurgy.clay_bucket": "Clay bucket",
+  "itemGroup.primitivemetallurgy": "Primitive Metallurgy",
+  "jei.primitivemetallurgy.bloomery": "Clay bloomery",
+  "primitivemetallurgy.ponder.bloomery_formation.header": "Forming a Bloomery",
+  "primitivemetallurgy.ponder.bloomery_formation.text_1": "Place two clay blocks on top of each other.",
+  "primitivemetallurgy.ponder.bloomery_formation.text_2": "Sneak and right-click the lower block with a shovel.",
+  "primitivemetallurgy.ponder.bloomery_formation.text_3": "The bloomery is now ready to use.",
+
+  "primitivemetallurgy.ponder.chimney_formation.header": "Forming a Chimney",
+  "primitivemetallurgy.ponder.chimney_formation.text_1": "Place a clay block on top of the bloomery.",
+  "primitivemetallurgy.ponder.chimney_formation.text_2": "Sneak and right-click the clay with a shovel.",
+  "primitivemetallurgy.ponder.chimney_formation.text_3": "The chimney allows the bloomery to reach higher temperatures."
+
+}

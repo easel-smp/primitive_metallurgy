@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "molten_metals:molten_iron_ceramic_ingot_mold",
+      "required": false
+    },
+    {
+      "id": "molten_metals:molten_brass_ceramic_ingot_mold",
+      "required": false
+    },
+    {
+      "id": "molten_metals:molten_copper_ceramic_ingot_mold",
+      "required": false
+    },
+    {
+      "id": "molten_metals:molten_bronze_ceramic_ingot_mold",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "primitivemetallurgy:block/bloomery_top_fired",
+    "front": "primitivemetallurgy:block/bloomery_face_fired_on",
+    "side": "primitivemetallurgy:block/bloomery_side_fired"
+  }
+}

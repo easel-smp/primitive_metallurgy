@@ -1,0 +1,11 @@
+newmtl m_2b42b98f-f800-bec0-f31f-fd1716153b0c
+map_Kd minecraft:block/spruce_planks
+
+newmtl m_366f78b1-e1eb-8a01-23f6-cb284d24c58f
+map_Kd minecraft:block/exposed_copper
+
+newmtl m_6a4197d3-1692-27dd-aa72-565d19855834
+map_Kd primitivemetallurgy:block/bellow_leather
+
+newmtl none
+map_Kd primitivemetallurgy:block/bellow_leather

@@ -1,0 +1,10 @@
+{
+  "loader": "neoforge:obj",
+  "model": "primitivemetallurgy:models/block/bellow.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "minecraft:block/spruce_planks"
+  }
+}

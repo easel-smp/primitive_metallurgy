@@ -1,0 +1,23 @@
+{
+  "type": "primitivemetallurgy:bloomery",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:raw_copper"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      },
+      "count": 1
+    }
+  ],
+  "duration": 250,
+  "result":{
+    "id": "primitivemetallurgy:crude_copper",
+    "count": 1
+  },
+  "required_capabilities": []
+}

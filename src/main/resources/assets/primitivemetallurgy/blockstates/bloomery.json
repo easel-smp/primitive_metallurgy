@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,fired=false,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_clay"
+    },
+    "facing=north,fired=false,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_clay_lit"
+    },
+    "facing=north,fired=true,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_fired"
+    },
+    "facing=north,fired=true,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_fired_lit"
+    }
+  }
+}

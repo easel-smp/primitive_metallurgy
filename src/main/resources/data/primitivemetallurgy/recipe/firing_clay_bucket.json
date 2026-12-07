@@ -1,0 +1,23 @@
+{
+  "type": "primitivemetallurgy:bloomery",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "primitivemetallurgy:unfired_clay_bucket"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      },
+      "count": 2
+    }
+  ],
+  "duration": 150,
+  "result":{
+    "id": "primitivemetallurgy:clay_bucket",
+    "count": 1
+  },
+  "requirements": []
+}

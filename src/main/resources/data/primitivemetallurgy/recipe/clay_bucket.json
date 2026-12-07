@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:shovels"
+    },
+    {
+      "item": "minecraft:clay"
+    }
+  ],
+  "result": {
+    "id": "primitivemetallurgy:unfired_clay_bucket",
+    "count": 1
+  }
+}
