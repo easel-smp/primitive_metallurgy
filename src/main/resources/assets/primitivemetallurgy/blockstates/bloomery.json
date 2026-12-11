@@ -1,16 +1,72 @@
 {
   "variants": {
     "facing=north,fired=false,lit=false": {
-      "model": "primitivemetallurgy:block/bloomery_clay"
+      "model": "primitivemetallurgy:block/bloomery_clay",
+      "y": 270
     },
+    "facing=east,fired=false,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_clay",
+      "y": 0
+    },
+    "facing=south,fired=false,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_clay",
+      "y": 90
+    },
+    "facing=west,fired=false,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_clay",
+      "y": 180
+    },
+
     "facing=north,fired=false,lit=true": {
-      "model": "primitivemetallurgy:block/bloomery_clay_lit"
+      "model": "primitivemetallurgy:block/bloomery_clay_lit",
+      "y": 270
     },
+    "facing=east,fired=false,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_clay_lit",
+      "y": 0
+    },
+    "facing=south,fired=false,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_clay_lit",
+      "y": 90
+    },
+    "facing=west,fired=false,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_clay_lit",
+      "y": 180
+    },
+
     "facing=north,fired=true,lit=false": {
-      "model": "primitivemetallurgy:block/bloomery_fired"
+      "model": "primitivemetallurgy:block/bloomery_fired",
+      "y": 270
     },
+    "facing=east,fired=true,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_fired",
+      "y": 0
+    },
+    "facing=south,fired=true,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_fired",
+      "y": 90
+    },
+    "facing=west,fired=true,lit=false": {
+      "model": "primitivemetallurgy:block/bloomery_fired",
+      "y": 180
+    },
+
+
     "facing=north,fired=true,lit=true": {
-      "model": "primitivemetallurgy:block/bloomery_fired_lit"
+      "model": "primitivemetallurgy:block/bloomery_fired_lit",
+      "y": 270
+    },
+    "facing=east,fired=true,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_fired_lit",
+      "y": 0
+    },
+    "facing=south,fired=true,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_fired_lit",
+      "y": 90
+    },
+    "facing=west,fired=true,lit=true": {
+      "model": "primitivemetallurgy:block/bloomery_fired_lit",
+      "y": 180
     }
   }
 }
